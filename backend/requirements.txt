@@ -62,7 +62,7 @@ rich==15.0.0
 rich-toolkit==0.20.6
 rignore==0.8.1
 rpds-py==2026.9.1
-rq==2.10.0
+rq==3.1.0
 sentry-sdk==2.66.1
 shellingham==1.5.4
 six==1.17.0
